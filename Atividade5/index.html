@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title> Forms </title>
   <style>
-
     body {
       background: linear-gradient(135deg, #2563eb 0%, #7c3aed 50%, #db2777 100%);
       background-size: 200% 200%;
@@ -22,20 +22,20 @@
 
     h1 {
       text-align: center;
-      font-size: 3rem; 
-      font-weight: 900; 
+      font-size: 3rem;
+      font-weight: 900;
       color: #ffffff;
-      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2), 
-                   0 1px 2px rgba(0, 0, 0, 0.2);
-      margin-bottom: 35px;  
+      text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2),
+        0 1px 2px rgba(0, 0, 0, 0.2);
+      margin-bottom: 35px;
     }
 
     .container {
-      background: rgba(255, 255, 255, 0.95); 
+      background: rgba(255, 255, 255, 0.95);
       max-width: 650px;
       width: 100%;
       padding: 40px;
-      border-radius: 16px; 
+      border-radius: 16px;
       box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
     }
 
@@ -55,9 +55,9 @@
       display: flex;
       flex-wrap: wrap;
       gap: 10px;
-      max-width: 600px; 
+      max-width: 600px;
       width: 100%;
-      margin: 0 auto; 
+      margin: 0 auto;
       background-color: #f8fafc;
     }
 
@@ -68,7 +68,7 @@
       flex: 1 1 200px;
     }
 
-    fieldset#dadosPessoais{
+    fieldset#dadosPessoais {
       border: 1px solid black;
       border-radius: 15px;
       font-size: 17px;
@@ -97,7 +97,7 @@
       display: flex;
       justify-content: flex-end;
     }
-    
+
     .grupo-campos legend {
       font-weight: 600;
       color: #475569;
@@ -109,17 +109,17 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
-      flex: 1 1 240px; 
+      flex: 1 1 240px;
     }
 
     .input-group label {
       font-size: 0.85rem;
       font-weight: 500;
-      color: #64748b; 
+      color: #64748b;
     }
 
-    .input-group input, 
-    .input-group textarea, 
+    .input-group input,
+    .input-group textarea,
     .input-group select {
       padding: 10px 14px;
       border: 1px solid #cbd5e1;
@@ -133,8 +133,8 @@
 
     .input-group input:focus {
       outline: none;
-      border-color: #3b82f6; 
-      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15); 
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
     }
 
     .btn-enviar:hover {
@@ -146,13 +146,16 @@
       body {
         padding: 20px 10px;
       }
+
       h1 {
         font-size: 2.2rem;
         margin-bottom: 20px;
       }
+
       .container {
         padding: 25px 20px;
       }
+
       .grupo-campos {
         padding: 16px;
       }
@@ -162,173 +165,119 @@
       h1 {
         font-size: 1.8rem;
       }
+
       .container {
         padding: 20px 15px;
       }
+
       .input-group {
         flex: 1 1 100%;
       }
+
       input[type=submit] {
         width: 100%;
       }
     }
-
   </style>
 </head>
+
 <body>
-  
-    <head>     
-      <h1 id="Tituloforms"> Atividade Formulário </h1>
-    </head>
 
-    <main>
+  <head>
+    <h1 id="Tituloforms"> Atividade Formulário </h1>
+  </head>
 
-      <section>
-        <div class="container">
-          <div class="forms">
-            <form id="formulario">
-              <div class="dadosPessoais">    
-                <fieldset id="dadosPessoais" class="grupo-campos">
-                  <legend> Dados Pessoais</legend>
-                    <div class="input-group">
-                    <label for="nomeCompleto"> Nome Completo </label>
-                      <input 
-                      type="text"
-                      id="nomeCompleto"
-                      name="nomeUsuario"
-                      placeholder="Seu nome completo"
-                      >
-                    </div>  
+  <main>
 
-                    <div class="input-group">
-                    <label for="email">E-mail</label>
-
-                      <input
-                      type="email"
-                      id="email"
-                      name="usuarioEmail"
-                      placeholder="seu e-mail"
-                      >
-                    </div>  
-
-                    <div class="input-group">
-                    <label for="senhaConf">Senha</label>
-                      <input 
-                      type="password" 
-                      name="senha" 
-                      id="senhaConf"
-                      placeholder="password"
-                      >  
-                    </div>
-
-                    <div class="input-group">
-                      <label for="apelido"> Como deseja ser chamado (Apelido) </label>
-                        <input 
-                        type="text" 
-                        name="apelido" 
-                        id="apelido"
-                        placeholder="Seu Apelido"
-                        >
-                    </div>
-
-                  <div class="input-group">  
-                    <label for="nascimento">Data Nascimento</label>
-                    <input 
-                    type="date" 
-                    name="dataNascimento" 
-                    id="nascimento"
-                    > 
-                  </div>
-                  
-                  <div class="input-group">
-                    <label for="sexo"> Sexo </label>
-                      <input 
-                        type="text"
-                        name="mas/fem"
-                        id="sexo"
-                        placeholder="Homem/Mulher"
-                        >   
-                  </div>    
-                </fieldset> 
-              </div>   
-
-              <div class="cursoInteresses">
-                  <fieldset id="cursoInteresses" class="grupo-campos">
-                    <legend> Curso e Interesses </legend>
-
-                      <div class="input-group">
-                        <label for="graduacao">Curso</label>
-                          <input 
-                          type="text" 
-                          name="cursos" 
-                          id="graduacao"
-                          placeholder="Seu curso"
-                          > 
-                      </div>
-
-                      <div class="input-group">
-                        <label for="ano">Ano que está cursando</label>
-                        <input 
-                        type="text"
-                        name="ano"
-                        id="ano"
-                        placeholder="Ano/Semestre"
-                        >
-                      </div>
-                      
-                      <div class="input-group">
-                        <label for="interesses"> Interesses </label>
-                          <input 
-                          type="text"
-                          name="intere"
-                          id="interesses"
-                          placeholder="Seus interesses"
-                          >  
-                      </div>  
-
-                      <div class="input-group">
-                        <label for="comentarios"> Comentários </label>
-                          <input
-                          type="text" 
-                          name="comentarios"
-                          id="comentarios"
-                          placeholder="Escreva algum comentário aqui.."
-                          >   
-                      </div>
-
-                      <div class="input-group">
-                        <label for="experiencias">Experiências adquiridas <br>(trabalhos/Pesquisas/etc)</label>
-                        <input 
-                        type="text"
-                        name="experiencias"
-                        id="experiencias"
-                        placeholder="Suas Experiências"
-                        >
-                      </div>  
-
-                      <div class="input-group">
-                          <label for="img">Imagem sua durante a graduação </label> 
-                            <input 
-                            type="image"
-                            name="campoImg"
-                            id="img"
-                            > 
-                      </div>
-
-                  </fieldset>
-                </div>  
-
-                <div id="enviar">
-                  <input type="submit" id="enviar">  
+    <section>
+      <div class="container">
+        <div class="forms">
+          <form id="formulario">
+            <div class="dadosPessoais">
+              <fieldset id="dadosPessoais" class="grupo-campos">
+                <legend> Dados Pessoais</legend>
+                <div class="input-group">
+                  <label for="nomeCompleto"> Nome Completo </label>
+                  <input type="text" id="nomeCompleto" name="nomeUsuario" placeholder="Seu nome completo">
                 </div>
-            </form>
-          </div>
-        </div>  
-      </section>
 
-    </main>
+                <div class="input-group">
+                  <label for="email">E-mail</label>
+
+                  <input type="email" id="email" name="usuarioEmail" placeholder="seu e-mail">
+                </div>
+
+                <div class="input-group">
+                  <label for="senhaConf">Senha</label>
+                  <input type="password" name="senha" id="senhaConf" placeholder="password">
+                </div>
+
+                <div class="input-group">
+                  <label for="apelido"> Como deseja ser chamado (Apelido) </label>
+                  <input type="text" name="apelido" id="apelido" placeholder="Seu Apelido">
+                </div>
+
+                <div class="input-group">
+                  <label for="nascimento">Data Nascimento</label>
+                  <input type="date" name="dataNascimento" id="nascimento">
+                </div>
+
+                <div class="input-group">
+                  <label for="sexo"> Sexo </label>
+                  <input type="text" name="mas/fem" id="sexo" placeholder="Homem/Mulher">
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="cursoInteresses">
+              <fieldset id="cursoInteresses" class="grupo-campos">
+                <legend> Curso e Interesses </legend>
+
+                <div class="input-group">
+                  <label for="graduacao">Curso</label>
+                  <input type="text" name="cursos" id="graduacao" placeholder="Seu curso">
+                </div>
+
+                <div class="input-group">
+                  <label for="ano">Ano que está cursando</label>
+                  <input type="text" name="ano" id="ano" placeholder="Ano/Semestre">
+                </div>
+
+                <div class="input-group">
+                  <label for="interesses"> Interesses </label>
+                  <input type="text" name="intere" id="interesses" placeholder="Seus interesses">
+                </div>
+
+                <div class="input-group">
+                  <label for="comentarios"> Comentários </label>
+                  <input type="text" name="comentarios" id="comentarios" placeholder="Escreva algum comentário aqui..">
+                </div>
+
+                <div class="input-group">
+                  <label for="experiencias">Experiências adquiridas <br>(trabalhos/Pesquisas/etc)</label>
+                  <input type="text" name="experiencias" id="experiencias" placeholder="Suas Experiências">
+                </div>
+
+                <div class="input-group">
+                  <label for="img">Imagem sua durante a graduação </label>
+                  <input type="image" name="campoImg" id="img">
+                </div>
+
+              </fieldset>
+            </div>
+
+            <div id="enviar">
+              <input type="submit" id="enviar">
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
 
 
 </body>
+
 </html>
